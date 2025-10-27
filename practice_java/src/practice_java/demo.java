@@ -13,6 +13,7 @@ public void newProgram(int a) {
 		System.out.println("even");
 	}else {
 		System.out.println("odd");
+		System.out.print(false);
 	}
 }
 }
